@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Test Écran</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      margin: 0;
+      background: #000;
+      color: #fff;
+      font-family: Arial, sans-serif;
+      text-align: center;
+      padding: 20px;
+    }
+    button {
+      width: 100%;
+      padding: 14px;
+      margin: 6px 0;
+      font-size: 18px;
+      background: #111;
+      color: #fff;
+      border: 1px solid #333;
+      border-radius: 4px;
+    }
+    #screen {
+      width: 100%;
+      height: 60vh;
+      margin-top: 20px;
+      border: 2px solid #333;
+      border-radius: 4px;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Test Écran</h1>
+
+  <button onclick="setColor('#ff0000')">Rouge</button>
+  <button onclick="setColor('#00ff00')">Vert</button>
+  <button onclick="setColor('#0000ff')">Bleu</button>
+  <button onclick="setColor('#ffffff')">Blanc</button>
+  <button onclick="setColor('#000000')">Noir</button>
+
+  <div id="screen"></div>
+
+  <script>
+    function setColor(c) {
+      document.getElementById("screen").style.background = c;
+    }
+  </script>
+
+</body>
+  </html>
+  
